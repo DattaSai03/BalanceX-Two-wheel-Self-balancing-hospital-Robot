@@ -366,7 +366,7 @@ sequenceDiagram
     participant Phone as Smartphone Browser
     participant AP as ESP32 Core 0 (HTTP Server)
     participant Q as FreeRTOS Queue & Telemetry Mux
-    participant Loop as ESP32 Core 1 (200 Hz Balance Loop)
+    participant Core1 as ESP32 Core 1 (200 Hz Balance Loop)
     participant Motor as L298N & Motors
 
     loop Every ~90 ms (Polling)
@@ -378,12 +378,11 @@ sequenceDiagram
 
     Phone->>AP: POST /api/cmd?c=forward
     AP->>Q: xQueueSend('f')
-    AP-->>Phone: 200 OK {"ok":true}
-    Loop->>Q: xQueueReceive()
-    Loop->>Loop: Set MODE_FORWARD & re-anchor target
-    Loop->>Motor: Apply updated PWM & Direction
+    AP-->>Phone: 200 OK (ok: true)
+    Core1->>Q: xQueueReceive()
+    Core1->>Core1: Set MODE_FORWARD & re-anchor target
+    Core1->>Motor: Apply updated PWM & Direction
 ```
-
 ---
 
 ## 🚧 Obstacle Detection and Safety
