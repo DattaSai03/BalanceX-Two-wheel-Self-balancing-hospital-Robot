@@ -361,7 +361,7 @@ BalanceX hosts a self-contained, zero-internet web application (`dashboard.h`) d
 
 ### Wireless Communication Sequence
 
-
+```mermaid
 sequenceDiagram
     participant Phone as Smartphone Browser
     participant AP as ESP32 Core 0 (HTTP Server)
@@ -382,7 +382,7 @@ sequenceDiagram
     Loop->>Q: xQueueReceive()
     Loop->>Loop: Set MODE_FORWARD & re-anchor target
     Loop->>Motor: Apply updated PWM & Direction
-
+```
 
 ---
 
