@@ -609,11 +609,11 @@ The following enhancements are planned for future iterations (not yet implemente
 **Project Guide:** Dr. Subhasish Mahapatra
 
 **Team Members:**
-1. **Devulapalli Datta Sai Srinivas** (`24BES7058`)
-2. **Vattikuti Sri Sasank** (`24BEV7035`)
-3. **Baswareddy Sreesanth Reddy** (`24BES7040`)
-4. **Vinjamuri Goutham** (`24BEC7109`)
-5. **Bollapragada Naga Srinivas** (`24BES7046`)
+1. **Devulapalli Datta Sai Srinivas**
+2. **Vattikuti Sri Sasank**
+3. **Baswareddy Sreesanth Reddy**
+4. **Vinjamuri Goutham**
+5. **Bollapragada Naga Srinivas**
 
 ---
 
